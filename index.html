@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caroline Bevan | Biochemistry and biotech analysis</title>
+<meta name="description" content="Caroline Bevan is a Georgia Tech biochemistry student working in drug delivery research and biotech investment analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal-900: #0b3538;
+    --teal-800: #144549;
+    --teal-600: #2c6b6c;
+    --teal-400: #5f9693;
+    --tan-100: #fbf6ec;
+    --tan-200: #f2e9d8;
+    --tan-300: #e0d3bb;
+    --accent: #4f9a97;
+    --accent-light: #8cc7c2;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--tan-100);
+    color: var(--teal-900);
+    font: 17px/1.65 var(--sans);
+  }
+  a { color: var(--teal-600); text-underline-offset: 3px; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(300px, 380px) 1fr;
+    min-height: 100vh;
+  }
+  header.side {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--teal-900);
+    color: var(--tan-100);
+    padding: 72px 44px 40px;
+  }
+  h1 {
+    font: 600 3.3rem/1.02 var(--serif);
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+  }
+  .tagline { color: var(--tan-300); margin: 0 0 28px; max-width: 28ch; }
+  nav ul, .contact { list-style: none; padding: 0; margin: 0; }
+  nav li { margin: 6px 0; }
+  header.side a { color: var(--tan-100); text-decoration: none; border-bottom: 2px solid transparent; padding-bottom: 1px; }
+  header.side a:hover { border-bottom-color: var(--accent-light); }
+  header.side a:focus-visible { outline-color: var(--accent-light); }
+  .contact { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--teal-600); font-size: 0.95rem; color: var(--tan-300); }
+  .contact li { margin: 4px 0; }
+
+  main { padding: 72px 56px 96px; max-width: 860px; }
+  section { margin-bottom: 64px; scroll-margin-top: 40px; }
+  h2 {
+    font: 600 1.7rem/1.2 var(--serif);
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+  }
+  p { margin: 0 0 16px; max-width: 62ch; }
+
+  .role { margin-bottom: 30px; }
+  .role-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .role h3 { font: 600 1.1rem/1.4 var(--sans); margin: 0; }
+  .when { color: var(--teal-600); font-size: 0.95rem; }
+  .where { color: var(--teal-600); margin: 0 0 8px; font-size: 0.95rem; }
+  .role ul { margin: 0; padding-left: 20px; max-width: 64ch; }
+  .role li { margin-bottom: 6px; }
+  .role li::marker { color: var(--accent); }
+
+  .empty {
+    background: var(--tan-200);
+    border-left: 4px solid var(--accent);
+    padding: 20px 24px;
+    border-radius: 0 6px 6px 0;
+    max-width: 62ch;
+  }
+  .empty p:last-child { margin-bottom: 0; }
+
+  dl { margin: 0; max-width: 64ch; }
+  dt { font-weight: 600; margin-top: 14px; }
+  dd { margin: 2px 0 0; color: var(--teal-800); }
+
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; }
+    header.side { position: static; height: auto; padding: 48px 28px 32px; }
+    h1 { font-size: 2.6rem; }
+    main { padding: 40px 28px 72px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <header class="side">
+    <h1>Caroline Bevan</h1>
+    <p class="tagline">Biochemistry student at Georgia Tech, working where drug delivery research meets biotech investing.</p>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </nav>
+    <ul class="contact">
+      <li><a href="mailto:cbevan3@gatech.edu">cbevan3@gatech.edu</a></li>
+      <li><a href="https://linkedin.com/in/caroline-bevan">linkedin.com/in/caroline-bevan</a></li>
+      <li>Atlanta, Georgia</li>
+    </ul>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>I study biochemistry at Georgia Tech (expected May 2028). In the lab I work on drug delivery chemistry: lipid nanoparticles, hydrogels, and the synthesis behind them. As a venture analyst, I read the science and the patents behind early-stage biotech companies and explain what they mean for an investment decision.</p>
+      <p>Outside of class I sail, take wildlife photographs, and play too many geography games.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="role">
+        <div class="role-head"><h3>Biotech Venture Capital Analyst</h3><span class="when">Sept 2026 to present</span></div>
+        <p class="where">Harbright Ventures, through GT BioConnect Consulting</p>
+        <ul>
+          <li>Write literature meta-analyses that translate each product's mechanism and technical risk for teammates without a science background.</li>
+          <li>Lead patent landscape and freedom-to-operate analyses on startup evaluations.</li>
+          <li>Assess clinical trial pipelines and regulatory pathways for early-stage biotech companies.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head"><h3>Undergraduate Researcher, Biomaterials and Precision Drug Delivery</h3><span class="when">Aug 2026 to present</span></div>
+        <p class="where">M.G. Finn Research Group, Georgia Tech</p>
+        <ul>
+          <li>Support a project on how lipid headgroup chemistry affects organ biodistribution of lipid nanoparticles.</li>
+          <li>Work on biodegradable hydrogels and multi-step organic synthesis of novel cross-linkers.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head"><h3>Undergraduate Researcher, Metallochemistry</h3><span class="when">Nov 2025 to May 2026</span></div>
+        <p class="where">Fahrni Lab, Georgia Tech</p>
+        <ul>
+          <li>Compared the cellular effects of copper chelation and zinc depletion using live-cell fluorescence microscopy.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head"><h3>Structures Engineer and Creative Lead</h3><span class="when">Aug 2025 to Aug 2026</span></div>
+        <p class="where">Ramblin' Rocket Club, High Altitude Balloon Team</p>
+        <ul>
+          <li>Designed payload housings and thermal cutdown safety systems in SolidWorks.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-head"><h3>Research Intern, Plant Metabolomics</h3><span class="when">Jun to Aug 2024</span></div>
+        <p class="where">Skirycz Lab, Michigan State University</p>
+        <ul>
+          <li>Developed an assay showing that an aphid salivary dipeptide suppresses a plant's immune response.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="empty">
+        <p><strong>Public case studies are in progress.</strong></p>
+        <p>I am writing up analyses of public drugs and technologies, built only from public patents, papers, and filings. Check back, or <a href="mailto:cbevan3@gatech.edu">email me</a> to hear when the first one is up.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Analysis</dt>
+        <dd>Patent landscape and freedom-to-operate analysis, market sizing, competitive landscapes, literature meta-analysis, clinical and regulatory assessment. Tools: Google Patents, USPTO Patent Center, PitchBook, PubMed.</dd>
+        <dt>Laboratory</dt>
+        <dd>Organic synthesis, NMR (MestReNova), fluorescence microscopy, chromatography, LC-ICP-MS, PCR, plant and insect assays. Tools: SciFinder, Reaxys, Signals Notebook.</dd>
+        <dt>Computing and design</dt>
+        <dd>Python, GraphPad Prism, ImageJ, SolidWorks, LaTeX.</dd>
+      </dl>
+    </section>
+  </main>
+
+</div>
+</body>
+</html>
